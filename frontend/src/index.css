@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Databricks Brand Colors - Light Theme */
+    --background: 40 13% 97%; /* Oat Light #F9F7F4 */
+    --foreground: 195 36% 14%; /* Navy 800 #1B3139 */
+    --card: 0 0% 100%; /* White #FFFFFF */
+    --card-foreground: 195 36% 14%; /* Navy 800 #1B3139 */
+    --popover: 0 0% 100%; /* White #FFFFFF */
+    --popover-foreground: 195 36% 14%; /* Navy 800 #1B3139 */
+    --primary: 9 100% 56%; /* Lava 600 #FF3621 */
+    --primary-foreground: 0 0% 100%; /* White #FFFFFF */
+    --secondary: 40 8% 93%; /* Oat Medium #EEEDE9 */
+    --secondary-foreground: 195 36% 14%; /* Navy 800 #1B3139 */
+    --muted: 40 8% 93%; /* Oat Medium #EEEDE9 */
+    --muted-foreground: 195 18% 35%; /* Navy lighter for better readability */
+    --accent: 40 8% 93%; /* Oat Medium #EEEDE9 */
+    --accent-foreground: 195 36% 14%; /* Navy 800 #1B3139 */
+    --destructive: 0 84% 60%; /* Keep existing red for errors */
+    --destructive-foreground: 0 0% 100%; /* White */
+    --border: 40 8% 88%; /* Slightly darker oat for borders */
+    --input: 40 8% 88%; /* Slightly darker oat for inputs */
+    --ring: 9 100% 56%; /* Lava 600 #FF3621 */
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    /* Databricks Brand Colors - Dark Theme */
+    --background: 195 36% 14%; /* Navy 800 #1B3139 */
+    --foreground: 40 13% 97%; /* Oat Light #F9F7F4 */
+    --card: 195 30% 18%; /* Navy lighter for cards */
+    --card-foreground: 40 13% 97%; /* Oat Light #F9F7F4 */
+    --popover: 195 30% 18%; /* Navy lighter for popovers */
+    --popover-foreground: 40 13% 97%; /* Oat Light #F9F7F4 */
+    --primary: 9 100% 56%; /* Lava 600 #FF3621 */
+    --primary-foreground: 0 0% 100%; /* White #FFFFFF */
+    --secondary: 195 20% 25%; /* Navy medium for secondary elements */
+    --secondary-foreground: 40 13% 97%; /* Oat Light #F9F7F4 */
+    --muted: 195 20% 25%; /* Navy medium for muted elements */
+    --muted-foreground: 40 8% 80%; /* Oat lighter for muted text */
+    --accent: 195 20% 25%; /* Navy medium for accents */
+    --accent-foreground: 40 13% 97%; /* Oat Light #F9F7F4 */
+    --destructive: 0 72% 51%; /* Slightly darker red for dark mode */
+    --destructive-foreground: 40 13% 97%; /* Oat Light #F9F7F4 */
+    --border: 195 20% 25%; /* Navy medium for borders */
+    --input: 195 20% 25%; /* Navy medium for inputs */
+    --ring: 9 100% 56%; /* Lava 600 #FF3621 */
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: 'Helvetica Neue', sans-serif;
+  }
+}
